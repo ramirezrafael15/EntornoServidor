@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de muebles</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Catálogo de muebles</h1>
+    <form id="filtros">
+        <input type="text" id="title" placeholder="Nombre">
+        <select id="company">
+            <option value="">Todas las empresas</option>
+            <option value="caressa">caressa</option>
+            <option value="ikea">ikea</option>
+            <option value="liddy">liddy</option>
+            <option value="marcos">marcos</option>
+        </select>
+        <input type="number" id="price" placeholder="Precio máximo" min="0" step="0.01">
+        <select id="limit">
+            <option value="6">6 por página</option>
+            <option value="10" selected>10 por página</option>
+            <option value="20">20 por página</option>
+        </select>
+        <button type="submit">Buscar</button>
+    </form>
+    <p id="mensaje"></p>
+    <section id="catalogo"></section>
+    <nav id="paginacion">
+        <button id="anterior" type="button">Anterior</button>
+        <span id="pagina"></span>
+        <button id="siguiente" type="button">Siguiente</button>
+    </nav>
+    <script src="app.js"></script>
+</body>
+</html>
